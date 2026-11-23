@@ -96,4 +96,34 @@ export const trackedVotes: TrackedVote[] = [
     yesEffect: "Voted to suspend the debt ceiling and cap discretionary spending",
     noEffect: "Voted against suspending the debt ceiling",
   },
+  {
+    legislationTitle: "Homeland Security and Further Additional Continuing Appropriations Act, 2026.",
+    categoryId: "government", // suggested via committee: Appropriations Committee
+    congress: 119,
+    houseVote: { year: 0, rollCall: 0 }, // MISSING — needs manual lookup
+    senateVote: { session: 2, rollCall: 74 },
+    date: "2026-04-30",
+    yesEffect: "Voted to pass the Homeland Security and Further Additional Continuing Appropriations Act, 2026.", // draft — edit
+    noEffect: "Voted against the Homeland Security and Further Additional Continuing Appropriations Act, 2026.", // draft — edit
+  },
+  {
+    legislationTitle: "Consolidated Appropriations Act, 2026",
+    categoryId: "government", // suggested via committee: Appropriations Committee
+    congress: 119,
+    houseVote: { year: 0, rollCall: 0 }, // MISSING — needs manual lookup
+    senateVote: { session: 2, rollCall: 53 },
+    date: "2026-02-03",
+    yesEffect: "Voted to pass the Consolidated Appropriations Act, 2026", // draft — edit
+    noEffect: "Voted against the Consolidated Appropriations Act, 2026", // draft — edit
+  },
+  {
+    legislationTitle: "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Internal Revenue Service relating to \"Gross Proceeds Reporting by Brokers That Regularly Provide Services Effectuating Digital Asset Sales\".",
+    categoryId: "government", // ⚠ low confidence — verify
+    congress: 119,
+    houseVote: { year: 0, rollCall: 0 }, // MISSING — needs manual lookup
+    senateVote: { session: 1, rollCall: 151 },
+    date: "2025-04-10",
+    yesEffect: "Voted to pass the Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Internal Revenue Service relating to \"Gross Proceeds Reporting by Brokers That Regularly Provide Services Effectuating Digital Asset Sales\".", // draft — edit
+    noEffect: "Voted against the Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Internal Revenue Service relating to \"Gross Proceeds Reporting by Brokers That Regularly Provide Services Effectuating Digital Asset Sales\".", // draft — edit
+  },
 ];
