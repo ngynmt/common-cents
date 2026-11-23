@@ -327,6 +327,58 @@ export const pendingBills: PendingBill[] = [
     lastAction: "Referred to the Subcommittee on Railroads, Pipelines, and Hazardous Materials.",
     lastActionDate: "2025-02-27",
   },
+  {
+    id: "hr-6213-placeholder",
+    congress: 119,
+    title: "Heat Workforce Standards Act of 2026",
+    shortTitle: "NEEDS EDIT", // NEEDS EDIT
+    billNumber: "H.R. 6213",
+    summary: "NEEDS EDIT — see https://www.congress.gov/bill/119th-congress/house-bill/6213", // NEEDS EDIT
+    status: "introduced",
+    passageLikelihood: "low",
+    champion: {
+      name: "Rep. Messmer, Mark B. [R-IN-8]",
+      party: "R",
+      chamber: "house",
+      state: "IN",
+      title: "Representative",
+    },
+    cosponsors: 75,
+    bipartisan: false,
+    impactedCategories: ["education"],
+    spendingImpacts: [], // NEEDS EDIT
+    totalAnnualImpact: 0, // NEEDS EDIT
+    cboScoreUrl: "",
+    congressUrl: "https://www.congress.gov/bill/119th-congress/house-bill/6213",
+    lastAction: "Placed on the Union Calendar, Calendar No. 783.",
+    lastActionDate: "2026-11-20",
+  },
+  {
+    id: "s-3597-placeholder",
+    congress: 119,
+    title: "National Quantum Initiative Reauthorization Act of 2026",
+    shortTitle: "NEEDS EDIT", // NEEDS EDIT
+    billNumber: "S. 3597",
+    summary: "NEEDS EDIT — see https://www.congress.gov/bill/119th-congress/senate-bill/3597", // NEEDS EDIT
+    status: "introduced",
+    passageLikelihood: "medium",
+    champion: {
+      name: "Sen. Young, Todd [R-IN]",
+      party: "R",
+      chamber: "senate",
+      state: "IN",
+      title: "Senator",
+    },
+    cosponsors: 19,
+    bipartisan: true,
+    impactedCategories: ["infrastructure"],
+    spendingImpacts: [], // NEEDS EDIT
+    totalAnnualImpact: 0, // NEEDS EDIT
+    cboScoreUrl: "",
+    congressUrl: "https://www.congress.gov/bill/119th-congress/senate-bill/3597",
+    lastAction: "Placed on Senate Legislative Calendar under General Orders. Calendar No. 718.",
+    lastActionDate: "2026-11-16",
+  },
 ];
 
 /**
