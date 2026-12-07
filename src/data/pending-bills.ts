@@ -327,6 +327,136 @@ export const pendingBills: PendingBill[] = [
     lastAction: "Referred to the Subcommittee on Railroads, Pipelines, and Hazardous Materials.",
     lastActionDate: "2025-02-27",
   },
+  {
+    id: "s-1748-placeholder",
+    congress: 119,
+    title: "Kids Online Safety Act",
+    shortTitle: "NEEDS EDIT", // NEEDS EDIT
+    billNumber: "S. 1748",
+    summary: "NEEDS EDIT — see https://www.congress.gov/bill/119th-congress/senate-bill/1748", // NEEDS EDIT
+    status: "introduced",
+    passageLikelihood: "high",
+    champion: {
+      name: "Sen. Blackburn, Marsha [R-TN]",
+      party: "R",
+      chamber: "senate",
+      state: "TN",
+      title: "Senator",
+    },
+    cosponsors: 77,
+    bipartisan: true,
+    impactedCategories: ["infrastructure"],
+    spendingImpacts: [], // NEEDS EDIT
+    totalAnnualImpact: 0, // NEEDS EDIT
+    cboScoreUrl: "",
+    congressUrl: "https://www.congress.gov/bill/119th-congress/senate-bill/1748",
+    lastAction: "Placed on Senate Legislative Calendar under General Orders. Calendar No. 751.",
+    lastActionDate: "2026-12-03",
+  },
+  {
+    id: "hr-2001-placeholder",
+    congress: 119,
+    title: "Action for Dental Health Act",
+    shortTitle: "NEEDS EDIT", // NEEDS EDIT
+    billNumber: "H.R. 2001",
+    summary: "NEEDS EDIT — see https://www.congress.gov/bill/119th-congress/house-bill/2001", // NEEDS EDIT
+    status: "passed_senate",
+    passageLikelihood: "high",
+    champion: {
+      name: "Rep. Kelly, Robin L. [D-IL-2]",
+      party: "D",
+      chamber: "house",
+      state: "IL",
+      title: "Representative",
+    },
+    cosponsors: 9,
+    bipartisan: true,
+    impactedCategories: ["healthcare"],
+    spendingImpacts: [], // NEEDS EDIT
+    totalAnnualImpact: 0, // NEEDS EDIT
+    cboScoreUrl: "",
+    congressUrl: "https://www.congress.gov/bill/119th-congress/house-bill/2001",
+    lastAction: "Passed Senate with an amendment by Unanimous Consent.",
+    lastActionDate: "2026-12-03",
+  },
+  {
+    id: "hr-1493-placeholder",
+    congress: 119,
+    title: "Dennis John Benigno Traumatic Brain Injury Program Reauthorization Act of 2026",
+    shortTitle: "NEEDS EDIT", // NEEDS EDIT
+    billNumber: "H.R. 1493",
+    summary: "NEEDS EDIT — see https://www.congress.gov/bill/119th-congress/house-bill/1493", // NEEDS EDIT
+    status: "passed_senate",
+    passageLikelihood: "high",
+    champion: {
+      name: "Rep. Pallone, Frank [D-NJ-6]",
+      party: "D",
+      chamber: "house",
+      state: "NJ",
+      title: "Representative",
+    },
+    cosponsors: 6,
+    bipartisan: true,
+    impactedCategories: ["healthcare"],
+    spendingImpacts: [], // NEEDS EDIT
+    totalAnnualImpact: 0, // NEEDS EDIT
+    cboScoreUrl: "",
+    congressUrl: "https://www.congress.gov/bill/119th-congress/house-bill/1493",
+    lastAction: "Passed Senate with an amendment by Unanimous Consent.",
+    lastActionDate: "2026-12-03",
+  },
+  {
+    id: "s-388-placeholder",
+    congress: 119,
+    title: "Promoting Resilient Buildings Act",
+    shortTitle: "NEEDS EDIT", // NEEDS EDIT
+    billNumber: "S. 388",
+    summary: "NEEDS EDIT — see https://www.congress.gov/bill/119th-congress/senate-bill/388", // NEEDS EDIT
+    status: "passed_senate",
+    passageLikelihood: "high",
+    champion: {
+      name: "Sen. Cornyn, John [R-TX]",
+      party: "R",
+      chamber: "senate",
+      state: "TX",
+      title: "Senator",
+    },
+    cosponsors: 1,
+    bipartisan: false,
+    impactedCategories: ["immigration"],
+    spendingImpacts: [], // NEEDS EDIT
+    totalAnnualImpact: 0, // NEEDS EDIT
+    cboScoreUrl: "",
+    congressUrl: "https://www.congress.gov/bill/119th-congress/senate-bill/388",
+    lastAction: "Passed Senate with an amendment by Unanimous Consent. (consideration: CR S6002; text of amendment in the nature of a substitute: CR S6002)",
+    lastActionDate: "2026-12-03",
+  },
+  {
+    id: "hr-2317-placeholder",
+    congress: 119,
+    title: "Northern Nevada Economic Development and Conservation Act of 2026",
+    shortTitle: "NEEDS EDIT", // NEEDS EDIT
+    billNumber: "H.R. 2317",
+    summary: "NEEDS EDIT — see https://www.congress.gov/bill/119th-congress/house-bill/2317", // NEEDS EDIT
+    status: "passed_senate",
+    passageLikelihood: "high",
+    champion: {
+      name: "Rep. Amodei, Mark E. [R-NV-2]",
+      party: "R",
+      chamber: "house",
+      state: "NV",
+      title: "Representative",
+    },
+    cosponsors: 0,
+    bipartisan: false,
+    impactedCategories: ["agriculture"],
+    spendingImpacts: [], // NEEDS EDIT
+    totalAnnualImpact: 0, // NEEDS EDIT
+    cboScoreUrl: "",
+    congressUrl: "https://www.congress.gov/bill/119th-congress/house-bill/2317",
+    lastAction: "Passed Senate with an amendment by Unanimous Consent.",
+    lastActionDate: "2026-12-03",
+  },
 ];
 
 /**
