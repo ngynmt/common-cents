@@ -327,6 +327,318 @@ export const pendingBills: PendingBill[] = [
     lastAction: "Referred to the Subcommittee on Railroads, Pipelines, and Hazardous Materials.",
     lastActionDate: "2025-02-27",
   },
+  {
+    id: "hr-8730-placeholder",
+    congress: 119,
+    title: "Connected Vehicle Security Act of 2026",
+    shortTitle: "NEEDS EDIT", // NEEDS EDIT
+    billNumber: "H.R. 8730",
+    summary: "NEEDS EDIT — see https://www.congress.gov/bill/119th-congress/house-bill/8730", // NEEDS EDIT
+    status: "introduced",
+    passageLikelihood: "high",
+    champion: {
+      name: "Rep. Moolenaar, John R. [R-MI-2]",
+      party: "R",
+      chamber: "house",
+      state: "MI",
+      title: "Representative",
+    },
+    cosponsors: 176,
+    bipartisan: true,
+    impactedCategories: ["international"],
+    spendingImpacts: [], // NEEDS EDIT
+    totalAnnualImpact: 0, // NEEDS EDIT
+    cboScoreUrl: "",
+    congressUrl: "https://www.congress.gov/bill/119th-congress/house-bill/8730",
+    lastAction: "Read the first time. Placed on Senate Legislative Calendar under Read the First Time.",
+    lastActionDate: "2026-12-10",
+  },
+  {
+    id: "hr-9489-placeholder",
+    congress: 119,
+    title: "GRACE for Military Survivors Act",
+    shortTitle: "NEEDS EDIT", // NEEDS EDIT
+    billNumber: "H.R. 9489",
+    summary: "NEEDS EDIT — see https://www.congress.gov/bill/119th-congress/house-bill/9489", // NEEDS EDIT
+    status: "passed_senate",
+    passageLikelihood: "high",
+    champion: {
+      name: "Rep. Thompson, Mike [D-CA-4]",
+      party: "D",
+      chamber: "house",
+      state: "CA",
+      title: "Representative",
+    },
+    cosponsors: 109,
+    bipartisan: true,
+    impactedCategories: ["defense"],
+    spendingImpacts: [], // NEEDS EDIT
+    totalAnnualImpact: 0, // NEEDS EDIT
+    cboScoreUrl: "",
+    congressUrl: "https://www.congress.gov/bill/119th-congress/house-bill/9489",
+    lastAction: "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6402)",
+    lastActionDate: "2026-12-11",
+  },
+  {
+    id: "hr-7613-placeholder",
+    congress: 119,
+    title: "ROTOR Act",
+    shortTitle: "NEEDS EDIT", // NEEDS EDIT
+    billNumber: "H.R. 7613",
+    summary: "NEEDS EDIT — see https://www.congress.gov/bill/119th-congress/house-bill/7613", // NEEDS EDIT
+    status: "introduced",
+    passageLikelihood: "medium",
+    champion: {
+      name: "Rep. Graves, Sam [R-MO-6]",
+      party: "R",
+      chamber: "house",
+      state: "MO",
+      title: "Representative",
+    },
+    cosponsors: 87,
+    bipartisan: true,
+    impactedCategories: ["infrastructure"],
+    spendingImpacts: [], // NEEDS EDIT
+    totalAnnualImpact: 0, // NEEDS EDIT
+    cboScoreUrl: "",
+    congressUrl: "https://www.congress.gov/bill/119th-congress/house-bill/7613",
+    lastAction: "Message on Senate action sent to the House.",
+    lastActionDate: "2026-12-10",
+  },
+  {
+    id: "hr-9237-placeholder",
+    congress: 119,
+    title: "Major Richard Star Take Care of America’s Veterans Act",
+    shortTitle: "NEEDS EDIT", // NEEDS EDIT
+    billNumber: "H.R. 9237",
+    summary: "NEEDS EDIT — see https://www.congress.gov/bill/119th-congress/house-bill/9237", // NEEDS EDIT
+    status: "passed_senate",
+    passageLikelihood: "high",
+    champion: {
+      name: "Rep. Bost, Mike [R-IL-12]",
+      party: "R",
+      chamber: "house",
+      state: "IL",
+      title: "Representative",
+    },
+    cosponsors: 30,
+    bipartisan: false,
+    impactedCategories: ["veterans"],
+    spendingImpacts: [], // NEEDS EDIT
+    totalAnnualImpact: 0, // NEEDS EDIT
+    cboScoreUrl: "",
+    congressUrl: "https://www.congress.gov/bill/119th-congress/house-bill/9237",
+    lastAction: "Passed Senate with an amendment by Voice Vote.",
+    lastActionDate: "2026-12-11",
+  },
+  {
+    id: "s-252-placeholder",
+    congress: 119,
+    title: "GOOD Act",
+    shortTitle: "NEEDS EDIT", // NEEDS EDIT
+    billNumber: "S. 252",
+    summary: "NEEDS EDIT — see https://www.congress.gov/bill/119th-congress/senate-bill/252", // NEEDS EDIT
+    status: "introduced",
+    passageLikelihood: "low",
+    champion: {
+      name: "Sen. Johnson, Ron [R-WI]",
+      party: "R",
+      chamber: "senate",
+      state: "WI",
+      title: "Senator",
+    },
+    cosponsors: 15,
+    bipartisan: false,
+    impactedCategories: ["immigration"],
+    spendingImpacts: [], // NEEDS EDIT
+    totalAnnualImpact: 0, // NEEDS EDIT
+    cboScoreUrl: "",
+    congressUrl: "https://www.congress.gov/bill/119th-congress/senate-bill/252",
+    lastAction: "Held at the desk.",
+    lastActionDate: "2026-12-10",
+  },
+  {
+    id: "s-3791-placeholder",
+    congress: 119,
+    title: "Regional Ocean Partnerships Reauthorization Act",
+    shortTitle: "NEEDS EDIT", // NEEDS EDIT
+    billNumber: "S. 3791",
+    summary: "NEEDS EDIT — see https://www.congress.gov/bill/119th-congress/senate-bill/3791", // NEEDS EDIT
+    status: "passed_senate",
+    passageLikelihood: "high",
+    champion: {
+      name: "Sen. Wicker, Roger F. [R-MS]",
+      party: "R",
+      chamber: "senate",
+      state: "MS",
+      title: "Senator",
+    },
+    cosponsors: 13,
+    bipartisan: true,
+    impactedCategories: ["infrastructure"],
+    spendingImpacts: [], // NEEDS EDIT
+    totalAnnualImpact: 0, // NEEDS EDIT
+    cboScoreUrl: "",
+    congressUrl: "https://www.congress.gov/bill/119th-congress/senate-bill/3791",
+    lastAction: "Passed Senate with an amendment by Unanimous Consent. (consideration: CR S6401; text of amendment in the nature of a substitute: CR S6401)",
+    lastActionDate: "2026-12-11",
+  },
+  {
+    id: "hr-152-placeholder",
+    congress: 119,
+    title: "Federal Disaster Assistance Coordination Act",
+    shortTitle: "NEEDS EDIT", // NEEDS EDIT
+    billNumber: "H.R. 152",
+    summary: "NEEDS EDIT — see https://www.congress.gov/bill/119th-congress/house-bill/152", // NEEDS EDIT
+    status: "passed_senate",
+    passageLikelihood: "high",
+    champion: {
+      name: "Rep. Ezell, Mike [R-MS-4]",
+      party: "R",
+      chamber: "house",
+      state: "MS",
+      title: "Representative",
+    },
+    cosponsors: 2,
+    bipartisan: false,
+    impactedCategories: ["immigration"],
+    spendingImpacts: [], // NEEDS EDIT
+    totalAnnualImpact: 0, // NEEDS EDIT
+    cboScoreUrl: "",
+    congressUrl: "https://www.congress.gov/bill/119th-congress/house-bill/152",
+    lastAction: "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6399)",
+    lastActionDate: "2026-12-11",
+  },
+  {
+    id: "s-1262-placeholder",
+    congress: 119,
+    title: "A bill to require the Secretary of Agriculture to release a reversionary interest in certain land in the Black River State Forest in Millston, Wisconsin, and for other purposes.",
+    shortTitle: "NEEDS EDIT", // NEEDS EDIT
+    billNumber: "S. 1262",
+    summary: "NEEDS EDIT — see https://www.congress.gov/bill/119th-congress/senate-bill/1262", // NEEDS EDIT
+    status: "passed_senate",
+    passageLikelihood: "high",
+    champion: {
+      name: "Sen. Johnson, Ron [R-WI]",
+      party: "R",
+      chamber: "senate",
+      state: "WI",
+      title: "Senator",
+    },
+    cosponsors: 1,
+    bipartisan: false,
+    impactedCategories: ["agriculture"],
+    spendingImpacts: [], // NEEDS EDIT
+    totalAnnualImpact: 0, // NEEDS EDIT
+    cboScoreUrl: "",
+    congressUrl: "https://www.congress.gov/bill/119th-congress/senate-bill/1262",
+    lastAction: "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6403-6404; text: CR S6403-6404)",
+    lastActionDate: "2026-12-11",
+  },
+  {
+    id: "hr-4284-placeholder",
+    congress: 119,
+    title: "Small Cemetery Conveyance Act",
+    shortTitle: "NEEDS EDIT", // NEEDS EDIT
+    billNumber: "H.R. 4284",
+    summary: "NEEDS EDIT — see https://www.congress.gov/bill/119th-congress/house-bill/4284", // NEEDS EDIT
+    status: "passed_senate",
+    passageLikelihood: "high",
+    champion: {
+      name: "Rep. Leger Fernandez, Teresa [D-NM-3]",
+      party: "D",
+      chamber: "house",
+      state: "NM",
+      title: "Representative",
+    },
+    cosponsors: 1,
+    bipartisan: false,
+    impactedCategories: ["agriculture"],
+    spendingImpacts: [], // NEEDS EDIT
+    totalAnnualImpact: 0, // NEEDS EDIT
+    cboScoreUrl: "",
+    congressUrl: "https://www.congress.gov/bill/119th-congress/house-bill/4284",
+    lastAction: "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6403)",
+    lastActionDate: "2026-12-11",
+  },
+  {
+    id: "s-3467-placeholder",
+    congress: 119,
+    title: "Virginia Graeme Baker Pool and Spa Safety Reauthorization Act",
+    shortTitle: "NEEDS EDIT", // NEEDS EDIT
+    billNumber: "S. 3467",
+    summary: "NEEDS EDIT — see https://www.congress.gov/bill/119th-congress/senate-bill/3467", // NEEDS EDIT
+    status: "passed_senate",
+    passageLikelihood: "high",
+    champion: {
+      name: "Sen. Klobuchar, Amy [D-MN]",
+      party: "D",
+      chamber: "senate",
+      state: "MN",
+      title: "Senator",
+    },
+    cosponsors: 1,
+    bipartisan: false,
+    impactedCategories: ["infrastructure"],
+    spendingImpacts: [], // NEEDS EDIT
+    totalAnnualImpact: 0, // NEEDS EDIT
+    cboScoreUrl: "",
+    congressUrl: "https://www.congress.gov/bill/119th-congress/senate-bill/3467",
+    lastAction: "Passed Senate with an amendment by Unanimous Consent. (consideration: CR S6401-6402; text of amendment in the nature of a substitute: CR S6401-6402)",
+    lastActionDate: "2026-12-11",
+  },
+  {
+    id: "hr-1612-placeholder",
+    congress: 119,
+    title: "Flatside Wilderness Additions Act",
+    shortTitle: "NEEDS EDIT", // NEEDS EDIT
+    billNumber: "H.R. 1612",
+    summary: "NEEDS EDIT — see https://www.congress.gov/bill/119th-congress/house-bill/1612", // NEEDS EDIT
+    status: "passed_senate",
+    passageLikelihood: "high",
+    champion: {
+      name: "Rep. Hill, J. French [R-AR-2]",
+      party: "R",
+      chamber: "house",
+      state: "AR",
+      title: "Representative",
+    },
+    cosponsors: 0,
+    bipartisan: false,
+    impactedCategories: ["agriculture"],
+    spendingImpacts: [], // NEEDS EDIT
+    totalAnnualImpact: 0, // NEEDS EDIT
+    cboScoreUrl: "",
+    congressUrl: "https://www.congress.gov/bill/119th-congress/house-bill/1612",
+    lastAction: "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6403)",
+    lastActionDate: "2026-12-11",
+  },
+  {
+    id: "hr-6869-placeholder",
+    congress: 119,
+    title: "To amend the Aamodt Litigation Settlement Act to modify a provision relating to the extension of certain dates for the completion of the Regional Water System, and for other purposes.",
+    shortTitle: "NEEDS EDIT", // NEEDS EDIT
+    billNumber: "H.R. 6869",
+    summary: "NEEDS EDIT — see https://www.congress.gov/bill/119th-congress/house-bill/6869", // NEEDS EDIT
+    status: "passed_senate",
+    passageLikelihood: "high",
+    champion: {
+      name: "Rep. Leger Fernandez, Teresa [D-NM-3]",
+      party: "D",
+      chamber: "house",
+      state: "NM",
+      title: "Representative",
+    },
+    cosponsors: 0,
+    bipartisan: false,
+    impactedCategories: ["infrastructure"],
+    spendingImpacts: [], // NEEDS EDIT
+    totalAnnualImpact: 0, // NEEDS EDIT
+    cboScoreUrl: "",
+    congressUrl: "https://www.congress.gov/bill/119th-congress/house-bill/6869",
+    lastAction: "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6402)",
+    lastActionDate: "2026-12-11",
+  },
 ];
 
 /**
