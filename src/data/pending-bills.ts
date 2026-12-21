@@ -327,6 +327,136 @@ export const pendingBills: PendingBill[] = [
     lastAction: "Referred to the Subcommittee on Railroads, Pipelines, and Hazardous Materials.",
     lastActionDate: "2025-02-27",
   },
+  {
+    id: "hr-7613-placeholder",
+    congress: 119,
+    title: "ROTOR Act",
+    shortTitle: "NEEDS EDIT", // NEEDS EDIT
+    billNumber: "H.R. 7613",
+    summary: "NEEDS EDIT — see https://www.congress.gov/bill/119th-congress/house-bill/7613", // NEEDS EDIT
+    status: "introduced",
+    passageLikelihood: "medium",
+    champion: {
+      name: "Rep. Graves, Sam [R-MO-6]",
+      party: "R",
+      chamber: "house",
+      state: "MO",
+      title: "Representative",
+    },
+    cosponsors: 87,
+    bipartisan: true,
+    impactedCategories: ["infrastructure"],
+    spendingImpacts: [], // NEEDS EDIT
+    totalAnnualImpact: 0, // NEEDS EDIT
+    cboScoreUrl: "",
+    congressUrl: "https://www.congress.gov/bill/119th-congress/house-bill/7613",
+    lastAction: "Motion to reconsider laid on the table Agreed to without objection.",
+    lastActionDate: "2026-12-16",
+  },
+  {
+    id: "s-1316-placeholder",
+    congress: 119,
+    title: "Strong Communities Act of 2025",
+    shortTitle: "NEEDS EDIT", // NEEDS EDIT
+    billNumber: "S. 1316",
+    summary: "NEEDS EDIT — see https://www.congress.gov/bill/119th-congress/senate-bill/1316", // NEEDS EDIT
+    status: "passed_senate",
+    passageLikelihood: "high",
+    champion: {
+      name: "Sen. Peters, Gary C. [D-MI]",
+      party: "D",
+      chamber: "senate",
+      state: "MI",
+      title: "Senator",
+    },
+    cosponsors: 16,
+    bipartisan: true,
+    impactedCategories: ["justice"],
+    spendingImpacts: [], // NEEDS EDIT
+    totalAnnualImpact: 0, // NEEDS EDIT
+    cboScoreUrl: "",
+    congressUrl: "https://www.congress.gov/bill/119th-congress/senate-bill/1316",
+    lastAction: "Passed Senate with an amendment by Voice Vote.",
+    lastActionDate: "2026-12-19",
+  },
+  {
+    id: "s-527-placeholder",
+    congress: 119,
+    title: "Prescription Pricing for the People Act of 2025",
+    shortTitle: "NEEDS EDIT", // NEEDS EDIT
+    billNumber: "S. 527",
+    summary: "NEEDS EDIT — see https://www.congress.gov/bill/119th-congress/senate-bill/527", // NEEDS EDIT
+    status: "passed_senate",
+    passageLikelihood: "high",
+    champion: {
+      name: "Sen. Grassley, Chuck [R-IA]",
+      party: "R",
+      chamber: "senate",
+      state: "IA",
+      title: "Senator",
+    },
+    cosponsors: 13,
+    bipartisan: true,
+    impactedCategories: ["justice"],
+    spendingImpacts: [], // NEEDS EDIT
+    totalAnnualImpact: 0, // NEEDS EDIT
+    cboScoreUrl: "",
+    congressUrl: "https://www.congress.gov/bill/119th-congress/senate-bill/527",
+    lastAction: "Passed Senate without amendment by Unanimous Consent.",
+    lastActionDate: "2026-12-18",
+  },
+  {
+    id: "hr-2159-placeholder",
+    congress: 119,
+    title: "Count the Crimes to Cut Act",
+    shortTitle: "NEEDS EDIT", // NEEDS EDIT
+    billNumber: "H.R. 2159",
+    summary: "NEEDS EDIT — see https://www.congress.gov/bill/119th-congress/house-bill/2159", // NEEDS EDIT
+    status: "passed_senate",
+    passageLikelihood: "high",
+    champion: {
+      name: "Rep. Roy, Chip [R-TX-21]",
+      party: "R",
+      chamber: "house",
+      state: "TX",
+      title: "Representative",
+    },
+    cosponsors: 4,
+    bipartisan: true,
+    impactedCategories: ["justice"],
+    spendingImpacts: [], // NEEDS EDIT
+    totalAnnualImpact: 0, // NEEDS EDIT
+    cboScoreUrl: "",
+    congressUrl: "https://www.congress.gov/bill/119th-congress/house-bill/2159",
+    lastAction: "Passed Senate without amendment by Unanimous Consent.",
+    lastActionDate: "2026-12-18",
+  },
+  {
+    id: "hr-7273-placeholder",
+    congress: 119,
+    title: "NASA Authorization Act",
+    shortTitle: "NEEDS EDIT", // NEEDS EDIT
+    billNumber: "H.R. 7273",
+    summary: "NEEDS EDIT — see https://www.congress.gov/bill/119th-congress/house-bill/7273", // NEEDS EDIT
+    status: "passed_senate",
+    passageLikelihood: "high",
+    champion: {
+      name: "Rep. Babin, Brian [R-TX-36]",
+      party: "R",
+      chamber: "house",
+      state: "TX",
+      title: "Representative",
+    },
+    cosponsors: 3,
+    bipartisan: true,
+    impactedCategories: ["science"],
+    spendingImpacts: [], // NEEDS EDIT
+    totalAnnualImpact: 0, // NEEDS EDIT
+    cboScoreUrl: "",
+    congressUrl: "https://www.congress.gov/bill/119th-congress/house-bill/7273",
+    lastAction: "Passed Senate without amendment by Unanimous Consent.",
+    lastActionDate: "2026-12-18",
+  },
 ];
 
 /**
