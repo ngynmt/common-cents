@@ -327,6 +327,58 @@ export const pendingBills: PendingBill[] = [
     lastAction: "Referred to the Subcommittee on Railroads, Pipelines, and Hazardous Materials.",
     lastActionDate: "2025-02-27",
   },
+  {
+    id: "hr-7613-placeholder",
+    congress: 119,
+    title: "ROTOR Act",
+    shortTitle: "NEEDS EDIT", // NEEDS EDIT
+    billNumber: "H.R. 7613",
+    summary: "NEEDS EDIT — see https://www.congress.gov/bill/119th-congress/house-bill/7613", // NEEDS EDIT
+    status: "introduced",
+    passageLikelihood: "medium",
+    champion: {
+      name: "Rep. Graves, Sam [R-MO-6]",
+      party: "R",
+      chamber: "house",
+      state: "MO",
+      title: "Representative",
+    },
+    cosponsors: 87,
+    bipartisan: true,
+    impactedCategories: ["infrastructure"],
+    spendingImpacts: [], // NEEDS EDIT
+    totalAnnualImpact: 0, // NEEDS EDIT
+    cboScoreUrl: "",
+    congressUrl: "https://www.congress.gov/bill/119th-congress/house-bill/7613",
+    lastAction: "Presented to President.",
+    lastActionDate: "2026-12-22",
+  },
+  {
+    id: "s-1316-placeholder",
+    congress: 119,
+    title: "Strong Communities Act of 2025",
+    shortTitle: "NEEDS EDIT", // NEEDS EDIT
+    billNumber: "S. 1316",
+    summary: "NEEDS EDIT — see https://www.congress.gov/bill/119th-congress/senate-bill/1316", // NEEDS EDIT
+    status: "introduced",
+    passageLikelihood: "medium",
+    champion: {
+      name: "Sen. Peters, Gary C. [D-MI]",
+      party: "D",
+      chamber: "senate",
+      state: "MI",
+      title: "Senator",
+    },
+    cosponsors: 16,
+    bipartisan: true,
+    impactedCategories: ["justice"],
+    spendingImpacts: [], // NEEDS EDIT
+    totalAnnualImpact: 0, // NEEDS EDIT
+    cboScoreUrl: "",
+    congressUrl: "https://www.congress.gov/bill/119th-congress/senate-bill/1316",
+    lastAction: "Held at the desk.",
+    lastActionDate: "2026-12-21",
+  },
 ];
 
 /**
